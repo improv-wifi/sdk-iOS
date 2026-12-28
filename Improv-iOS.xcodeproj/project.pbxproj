@@ -20,6 +20,7 @@
 		42AA4C9C2C35727800EA2E99 /* Improv_iOS.docc in Sources */ = {isa = PBXBuildFile; fileRef = 42AA4C9B2C35727800EA2E99 /* Improv_iOS.docc */; };
 		42AA4CA22C35727800EA2E99 /* Improv_iOS.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 42AA4C972C35727800EA2E99 /* Improv_iOS.framework */; };
 		42AA4CA72C35727800EA2E99 /* ImprovManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42AA4CA62C35727800EA2E99 /* ImprovManagerTests.swift */; };
+		42B7D1012EFF10000026B72C /* BluetoothManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42B7D1022EFF10000026B72C /* BluetoothManagerTests.swift */; };
 		42AA4CA82C35727800EA2E99 /* Improv_iOS.h in Headers */ = {isa = PBXBuildFile; fileRef = 42AA4C9A2C35727800EA2E99 /* Improv_iOS.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		42AA4CB82C3572C400EA2E99 /* Improv_iOS_DemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42AA4CB72C3572C400EA2E99 /* Improv_iOS_DemoApp.swift */; };
 		42AA4CBA2C3572C400EA2E99 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42AA4CB92C3572C400EA2E99 /* ContentView.swift */; };
@@ -84,6 +85,7 @@
 		42AA4C9B2C35727800EA2E99 /* Improv_iOS.docc */ = {isa = PBXFileReference; lastKnownFileType = folder.documentationcatalog; path = Improv_iOS.docc; sourceTree = "<group>"; };
 		42AA4CA12C35727800EA2E99 /* Improv-iOSTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Improv-iOSTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		42AA4CA62C35727800EA2E99 /* ImprovManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImprovManagerTests.swift; sourceTree = "<group>"; };
+		42B7D1022EFF10000026B72C /* BluetoothManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothManagerTests.swift; sourceTree = "<group>"; };
 		42AA4CB52C3572C400EA2E99 /* Improve-iOS-Demo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Improve-iOS-Demo.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		42AA4CB72C3572C400EA2E99 /* Improv_iOS_DemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Improv_iOS_DemoApp.swift; sourceTree = "<group>"; };
 		42AA4CB92C3572C400EA2E99 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -182,6 +184,7 @@
 			children = (
 				420C42822C400FE60026B72C /* Mocks */,
 				42AA4CA62C35727800EA2E99 /* ImprovManagerTests.swift */,
+				42B7D1022EFF10000026B72C /* BluetoothManagerTests.swift */,
 				420C42892C4015370026B72C /* BluetoothUUIDsTests.swift */,
 				420C428B2C4015E20026B72C /* ErrorStateTests.swift */,
 				420C428D2C40162F0026B72C /* DeviceStateTests.swift */,
@@ -389,6 +392,7 @@
 				420C42862C40100F0026B72C /* MockBluetoothManager.swift in Sources */,
 				420C428E2C40162F0026B72C /* DeviceStateTests.swift in Sources */,
 				42AA4CA72C35727800EA2E99 /* ImprovManagerTests.swift in Sources */,
+				42B7D1012EFF10000026B72C /* BluetoothManagerTests.swift in Sources */,
 				420C42902C4016870026B72C /* RpcCommandTests.swift in Sources */,
 				420C42842C400FED0026B72C /* MockBluetoothManagerDelegate.swift in Sources */,
 				420C428C2C4015E20026B72C /* ErrorStateTests.swift in Sources */,
