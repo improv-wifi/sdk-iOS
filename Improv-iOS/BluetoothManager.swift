@@ -220,7 +220,7 @@ extension BluetoothManager: CBCentralManagerDelegate {
     public func centralManager(_ central: CBCentralManager, didDisconnectPeripheral peripheral: CBPeripheral, error: Error?) {
         Logger.main.info("Successfully disconnected from \(peripheral.identifier.uuidString)")
         bluetoothGatt = nil
-        delegate?.didConnect(peripheral: peripheral)
+        delegate?.didDisconnect(peripheral: peripheral)
         if pendingOperation is Connect {
             signalEndOfOperation()
         }
