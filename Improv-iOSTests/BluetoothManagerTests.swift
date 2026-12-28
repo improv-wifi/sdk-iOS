@@ -5,6 +5,7 @@
 
 import XCTest
 import CoreBluetooth
+import ObjectiveC
 @testable import Improv_iOS
 
 final class BluetoothManagerTests: XCTestCase {
